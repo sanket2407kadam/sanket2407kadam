@@ -143,20 +143,6 @@ Recognized for debugging skills, problem-solving ability, and identifying softwa
 
 ---
 
-## 📚 Currently Learning
-
-* Advanced Java
-* Spring Boot
-* Microservices
-* REST API Development
-* Angular
-* React.js
-* Node.js
-* Python
-* Data Structures & Algorithms
-* System Design
-
----
 
 ## 💡 What I Love Building
 
