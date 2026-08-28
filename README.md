@@ -187,13 +187,6 @@ https://www.linkedin.com/in/sanket-kadam2004
 
 ---
 
-## 📈 GitHub Stats
-
-![Sanket's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sanket2407kadam\&show_icons=true\&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sanket2407kadam\&layout=compact\&hide_border=true)
-
----
 
 
 ## ⭐ Profile Visitors
