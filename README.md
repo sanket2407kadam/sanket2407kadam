@@ -30,7 +30,7 @@
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+### 💻 Programming Languages
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -39,7 +39,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-### Frontend Development
+### 🌐 Frontend Development
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -48,22 +48,23 @@
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 
-### Backend Development
+### ⚙️ Backend Development
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![JSP](https://img.shields.io/badge/JSP-007396?style=for-the-badge)
+![Servlets](https://img.shields.io/badge/Servlets-007396?style=for-the-badge)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
 
-### Databases
+### 🗄️ Databases
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### Tools & Technologies
+### 🧰 Tools & Technologies
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -80,43 +81,27 @@
 
 A full-stack movie streaming application with a modern interface and backend integration.
 
-**Tech Stack:** `Next.js` `Spring Boot` `PostgreSQL`
+**Technologies:** `Next.js` `Spring Boot` `PostgreSQL`
 
 ### 🍔 2. Mealora – Food Ordering Platform
 
-A Java full-stack food ordering application with user authentication, restaurant and food management, cart and order functionality.
+A Java full-stack food ordering application with user authentication, food management, shopping cart and order functionality.
 
-**Tech Stack:** `Next.js` `Spring Boot` `PostgreSQL` `JWT`
+**Technologies:** `Next.js` `Spring Boot` `PostgreSQL` `JWT`
 
-### 🎓 3. Nexora Coders – Online Learning Platform
-
-An online coding education platform designed to provide programming courses and learning resources.
-
-**Tech Stack:** `Next.js` `Node.js` `Express.js` `MongoDB`
-
-[🔗 View Repository](https://github.com/sanket2407kadam/Nexora-Coders)
-
-### 💼 4. SK Solution – Freelance Services Platform
-
-A professional freelance services platform for showcasing digital services, projects and business solutions.
-
-**Tech Stack:** `Next.js` `Node.js` `Express.js` `MongoDB`
-
-[🔗 View Repository](https://github.com/sanket2407kadam/SkSolution)
-
-### 📚 5. HappyNest – E-Book Platform
+### 📚 3. HappyNest – E-Book Platform
 
 A modern e-book platform with a clean interface for discovering and exploring digital books.
 
-**Tech Stack:** `Next.js` `React` `Tailwind CSS`
+**Technologies:** `Next.js` `React` `Tailwind CSS`
 
 [🔗 View Repository](https://github.com/sanket2407kadam/HappyNest)
 
-### 🛒 6. ShopKart – E-Commerce Platform
+### 🛒 4. ShopKart – E-Commerce Platform
 
 A Flipkart-inspired frontend e-commerce application featuring product listings, search, wishlist and shopping cart functionality.
 
-**Tech Stack:** `Next.js` `React` `TypeScript` `Tailwind CSS`
+**Technologies:** `Next.js` `React` `TypeScript` `Tailwind CSS`
 
 [🔗 View Repository](https://github.com/sanket2407kadam/ShopKart)
 
@@ -146,7 +131,7 @@ Recognized for debugging skills, problem-solving ability and identifying softwar
 
 ---
 
-## 🐍 Contribution Activity
+## 🐍 GitHub Contribution Activity
 
 <div align="center">
 
@@ -177,6 +162,8 @@ Recognized for debugging skills, problem-solving ability and identifying softwar
 <img src="https://komarev.com/ghpvc/?username=sanket2407kadam&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
 
 </div>
+
+---
 
 <div align="center">
 
