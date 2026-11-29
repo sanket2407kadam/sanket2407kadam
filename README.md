@@ -77,19 +77,19 @@
 
 ## 🚀 Latest Projects
 
-### 🎬 StreamFlix – Movie Streaming Platform
+### 🎬 1. StreamFlix – Movie Streaming Platform
 
 A full-stack movie streaming application with a modern interface and backend integration.
 
 **Technologies:** `Next.js` `Spring Boot` `PostgreSQL`
 
-### 🍔 Mealora – Food Ordering Platform
+### 🍔 2. Mealora – Food Ordering Platform
 
 A Java full-stack food ordering application with authentication, food management, shopping cart and order functionality.
 
 **Technologies:** `Next.js` `Spring Boot` `PostgreSQL` `JWT`
 
-### 📚 HappyNest – E-Book Platform
+### 📚 3. HappyNest – E-Book Platform
 
 A modern e-book platform with a clean interface for discovering and exploring digital books.
 
@@ -97,7 +97,7 @@ A modern e-book platform with a clean interface for discovering and exploring di
 
 [🔗 View Repository](https://github.com/sanket2407kadam/HappyNest)
 
-### 🛒 ShopKart – E-Commerce Platform
+### 🛒 4. ShopKart – E-Commerce Platform
 
 A Flipkart-inspired frontend e-commerce application featuring product listings, search, wishlist and shopping cart functionality.
 
@@ -123,19 +123,9 @@ Recognized for debugging skills, problem-solving ability and identifying softwar
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanket2407kadam&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=sanket2407kadam&theme=tokyonight&hide_border=true" width="65%" />
-
-</div>
-
----
-
-## 🐍 GitHub Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/sanket2407kadam/sanket2407kadam/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 
 </div>
 
