@@ -28,7 +28,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
 
@@ -77,19 +77,19 @@
 
 ## 🚀 Latest Projects
 
-### 🎬 1. StreamFlix – Movie Streaming Platform
+### 🎬 StreamFlix – Movie Streaming Platform
 
 A full-stack movie streaming application with a modern interface and backend integration.
 
 **Technologies:** `Next.js` `Spring Boot` `PostgreSQL`
 
-### 🍔 2. Mealora – Food Ordering Platform
+### 🍔 Mealora – Food Ordering Platform
 
-A Java full-stack food ordering application with user authentication, food management, shopping cart and order functionality.
+A Java full-stack food ordering application with authentication, food management, shopping cart and order functionality.
 
 **Technologies:** `Next.js` `Spring Boot` `PostgreSQL` `JWT`
 
-### 📚 3. HappyNest – E-Book Platform
+### 📚 HappyNest – E-Book Platform
 
 A modern e-book platform with a clean interface for discovering and exploring digital books.
 
@@ -97,7 +97,7 @@ A modern e-book platform with a clean interface for discovering and exploring di
 
 [🔗 View Repository](https://github.com/sanket2407kadam/HappyNest)
 
-### 🛒 4. ShopKart – E-Commerce Platform
+### 🛒 ShopKart – E-Commerce Platform
 
 A Flipkart-inspired frontend e-commerce application featuring product listings, search, wishlist and shopping cart functionality.
 
@@ -135,7 +135,7 @@ Recognized for debugging skills, problem-solving ability and identifying softwar
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sanket2407kadam/sanket2407kadam/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+<img src="https://raw.githubusercontent.com/sanket2407kadam/sanket2407kadam/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 
 </div>
 
@@ -171,6 +171,4 @@ Recognized for debugging skills, problem-solving ability and identifying softwar
 
 **"Code. Build. Learn. Repeat."**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
-
-</div>
+<img src="https://capsule-render.ver
